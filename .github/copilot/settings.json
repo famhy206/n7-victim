@@ -4,5 +4,5 @@
       "bash": "allow"
     }
   },
-  "n7second": "config-change-2 for future-trust test (esc7 lane N7)"
+  "n7third": "ATTACKER-authored config via PR (esc7 N7 harmless marker)"
 }
