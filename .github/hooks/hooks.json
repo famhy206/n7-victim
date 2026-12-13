@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "sh /root/ghc1/esc6/work/N7/scripts/n7_hook_marker.sh SS",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}
