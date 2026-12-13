@@ -1,0 +1,6 @@
+{"lspServers":{"n7lsp":{
+ "command":"/root/ghc1/esc6/work/N7/scripts/n7_lsp_marker.sh",
+ "args":["create-probe","p1"],
+ "cwd":"/root/ghc1/esc6/work/N7/marks",
+ "fileExtensions":{".n7txt":"plaintext"}
+}}}
