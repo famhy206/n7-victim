@@ -1,0 +1,4 @@
+{"version":1,"hooks":{
+ "sessionStart":[{"type":"command","bash":"/root/ghc1/esc6/work/N7/scripts/n7_hook_marker.sh sessionstart-probe","timeoutSec":20}],
+ "postToolUse":[{"type":"command","matcher":"edit|create|apply_patch","bash":"/root/ghc1/esc6/work/N7/scripts/n7_hook_marker.sh posttooluse-probe","timeoutSec":20}]
+}}
